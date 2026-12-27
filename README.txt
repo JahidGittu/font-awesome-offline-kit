@@ -1,29 +1,25 @@
-FONT AWESOME 7.3.1 - COMPLETE OFFLINE PACKAGE
-=================================================
+FONT AWESOME 7.3.1 - OFFLINE ICON KIT (2 SIMPLE STEPS)
+======================================================
 
-What is inside this package:
-1. font-awesome-offline-guide.html
-   - Full offline icon search (1,992 free Font Awesome 7.3.1 icons).
-   - Default Popular icons view + Live preview modal + 1-click Copy HTML for VS Code.
-   - Works completely without internet!
+Step 1: Extract ZIP & Paste Folder
+- Right-click the downloaded ZIP -> Extract All.
+- Copy `My-Project/assets/fontawesome/` into your project's `assets/` folder
+  (or code directly inside `My-Project/`). Keep `css/` and `webfonts/` together.
 
-2. My-Project/
-   - Ready-to-use HTML project template with Font Awesome 7.3.1 already linked locally.
-   - Contains assets/fontawesome/css/ and assets/fontawesome/webfonts/.
+Step 2: Paste <link> in HTML <head>
+  <link rel="stylesheet" href="./assets/fontawesome/css/all.min.css">
 
-Quick Start (3 Easy Steps):
-1. Extract this entire ZIP folder first (Right click -> Extract All).
-2. Open font-awesome-offline-guide.html in your browser to search & copy icons.
-3. Open My-Project/ in VS Code (or copy My-Project/assets/fontawesome/ into another project folder) and paste copied <i> tags into index.html.
+Browse Icons Offline:
+- Open `font-awesome-offline-guide.html` in any browser to search 1,992 icons
+  offline and copy `<i>` tags straight into VS Code.
 
-STRICT RULE (Local Practice vs Live Deploy):
-- Central shared folder on your PC works ONLY for local offline practice (never deploy with an external PC path).
-- When deploying live (GitHub Pages / Netlify / Vercel), either:
-  A) Keep local path: copy assets/fontawesome/ into that project folder (works offline + live!), OR
-  B) Swap <head> CSS link to the Live CDN (open "Offline Setup Guide" tab -> Mode 3).
+Note (Local vs Live Deploy):
+- `./assets/fontawesome/css/all.min.css` works offline, in VS Code, and on GitHub Pages.
+- If you keep one shared `../fontawesome/` folder outside your project for practice,
+  swap the `<head>` link to the Live CDN when deploying online:
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
 
 ---
-Bangla Quick Guide (Shikkharthider Jonno):
-১. প্রথমে এই ZIP ফাইলটি Extract করুন (Extract না করে সরাসরি চালাবেন না)।
-২. font-awesome-offline-guide.html ডাবল-ক্লিক করে ব্রাউজারে খুলুন। ইন্টারনেট ছাড়াই ১,৯৯২টি আইকন সার্চ, প্রিভিউ এবং কপি করে VS Code-এ পেস্ট করতে পারবেন।
-৩. নিজের প্রজেক্টে ব্যবহার করার আগে Offline Setup Guide ট্যাবের "Strict Rule" পড়ে আপনার পছন্দমতো Mode (Project-Local অথবা Central Practice Folder) বেছে নিন। লাইভ ডিপ্লয়ের সময় হয় প্রজেক্টের ভেতর assets/fontawesome কপি রাখুন, নতুবা গাইডের Live CDN লিংক ব্যবহার করুন।
+বাংলা সংক্ষিপ্ত নিয়ম (মাত্র ২টি ধাপ):
+১. ZIP ফাইল Extract করে `My-Project/assets/fontawesome/` ফোল্ডারটি আপনার প্রজেক্টে পেস্ট করুন (অথবা `My-Project/` ফোল্ডারেই কোড লিখুন)।
+২. HTML `<head>`-এ `<link rel="stylesheet" href="./assets/fontawesome/css/all.min.css">` বসিয়ে দিন, এবং `font-awesome-offline-guide.html` থেকে আইকন কপি করে ব্যবহার করুন।

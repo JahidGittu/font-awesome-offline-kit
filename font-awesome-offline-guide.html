@@ -1012,20 +1012,20 @@
       border-top: 1px solid var(--line);
     }
 
-    /* Setup Guide Card (Preserved Original 4-Step Guide) */
+    /* Setup Guide Card (Clean 2-Step Guide) */
     .setup-card {
-      width: min(100%, 820px);
+      width: min(100%, 760px);
       margin: 0 auto;
-      padding: 44px 52px;
+      padding: 34px 40px;
       background: var(--surface);
       border: 1px solid var(--line);
       border-radius: var(--radius);
       box-shadow: 0 8px 30px rgba(16, 24, 40, .045);
     }
     .setup-card h2 {
-      margin: 0 0 10px;
-      font-size: 19px;
-      letter-spacing: -.35px;
+      margin: 0 0 8px;
+      font-size: 17px;
+      letter-spacing: -.25px;
     }
     .setup-top {
       display: flex;
@@ -1033,37 +1033,33 @@
       align-items: flex-start;
       gap: 16px;
       flex-wrap: wrap;
-      margin-bottom: 10px;
+      margin-bottom: 6px;
     }
-    .pills { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 22px; }
-    .pill { padding: 4px 10px; border: 1px solid var(--line); border-radius: 99px; color: #475467; font-size: 11px; font-weight: 650; }
-    .notice { margin: 18px 0 26px; padding: 13px 15px; background: var(--blue-soft); border: 1px solid #dbeafe; border-radius: 9px; }
-    .notice strong { display: block; margin-bottom: 2px; }
-    .setup-card section { margin-top: 28px; }
-    .setup-card p { margin: 8px 0 12px; }
+    .setup-card section { margin-top: 22px; }
+    .setup-card p { margin: 6px 0 10px; font-size: 14px; }
     .step {
       display: inline-grid;
       place-items: center;
-      width: 23px;
-      height: 23px;
+      width: 22px;
+      height: 22px;
       margin-right: 7px;
-      border-radius: 7px;
+      border-radius: 6px;
       background: #edf2ff;
       color: #344fc4;
       font-size: 12px;
       font-weight: 800;
       vertical-align: 1px;
     }
-    .codebox { position: relative; margin: 12px 0 16px; }
+    .codebox { position: relative; margin: 10px 0 12px; }
     pre {
       margin: 0;
       overflow-x: auto;
-      padding: 37px 15px 15px;
+      padding: 35px 14px 13px;
       border: 1px solid #e8ebf0;
       border-radius: 9px;
       background: var(--code);
       color: #243044;
-      font: 13px/1.65 Consolas, "SFMono-Regular", Menlo, monospace;
+      font: 13px/1.6 Consolas, "SFMono-Regular", Menlo, monospace;
       tab-size: 2;
     }
     code { font-family: Consolas, "SFMono-Regular", Menlo, monospace; font-size: .92em; }
@@ -1084,208 +1080,32 @@
     .copy:hover { border-color: #a8c5ff; color: var(--blue); }
     .copy.done { color: var(--green); border-color: #b7e2cc; }
     .tree {
-      margin: 12px 0;
-      padding: 13px 15px;
+      margin: 10px 0 0;
+      padding: 11px 14px;
       border: 1px solid var(--line);
       border-radius: 9px;
       background: #fbfcfe;
       color: #344054;
-      font: 13px/1.65 Consolas, monospace;
+      font: 13px/1.55 Consolas, monospace;
       white-space: pre;
       overflow-x: auto;
     }
-    ol { margin: 8px 0 12px; padding-left: 22px; }
-    li { margin: 5px 0; padding-left: 2px; }
-    .links { display: flex; flex-wrap: wrap; gap: 9px 18px; margin-top: 12px; font-size: 13px; font-weight: 650; }
-    .small { color: var(--muted); font-size: 12px; }
-    .footer { margin-top: 34px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; }
-
-    /* Dynamic Setup Configurator & Strict Rule Styles */
-    .strict-rule {
-      margin: 16px 0 18px;
-      padding: 16px 18px;
-      border-radius: 12px;
-      background: #fffbeb;
-      border: 1px solid #fcd34d;
-      border-left: 5px solid #d97706;
-      color: var(--ink);
-    }
-    .strict-rule-head {
-      display: inline-flex;
+    .setup-note {
+      display: flex;
       align-items: center;
       gap: 7px;
-      font-size: 11px;
-      font-weight: 800;
-      letter-spacing: .08em;
-      text-transform: uppercase;
-      color: #b45309;
-      margin-bottom: 6px;
-    }
-    .strict-rule h3 {
-      margin: 0 0 8px;
-      font-size: 16px;
-      color: #78350f;
-    }
-    .strict-rule ul {
-      margin: 0;
-      padding-left: 18px;
-      font-size: 13.5px;
-      color: #451a03;
-    }
-    .strict-rule li { margin: 5px 0; }
-    .detected-banner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      flex-wrap: wrap;
-      padding: 11px 14px;
-      border-radius: 10px;
-      background: #f8fafc;
-      border: 1px solid var(--line);
+      margin: -2px 0 12px;
       font-size: 12.5px;
-      margin-bottom: 18px;
-    }
-    .detected-path-val {
-      display: block;
-      margin-top: 3px;
-      padding: 4px 8px;
-      border-radius: 6px;
-      background: #ffffff;
-      border: 1px solid var(--line);
-      font-family: Consolas, "SFMono-Regular", Menlo, monospace;
-      font-size: 12px;
-      color: var(--navy);
-      overflow-wrap: anywhere;
-      word-break: normal;
-    }
-    .strategy-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 10px;
-      margin: 14px 0 12px;
-    }
-    .strategy-btn {
-      text-align: left;
-      padding: 12px 13px;
-      border-radius: 11px;
-      border: 1.5px solid var(--line);
-      background: #ffffff;
-      color: var(--ink);
-      font-family: inherit;
-      cursor: pointer;
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
-      transition: border-color .15s, background-color .15s, box-shadow .15s;
-    }
-    .strategy-btn:hover:not(.active) {
-      border-color: var(--blue-border);
-      background: #f8fafc;
-    }
-    .strategy-btn.active {
-      border-color: var(--blue);
-      background: var(--blue-soft);
-      box-shadow: 0 2px 10px rgba(37, 99, 235, .1);
-    }
-    .strategy-btn strong {
-      font-size: 13px;
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      color: var(--ink);
-    }
-    .strategy-btn.active strong { color: var(--blue-hover); }
-    .strategy-btn span {
-      font-size: 11.5px;
       color: var(--muted);
-      line-height: 1.35;
     }
-    .central-panel {
-      padding: 13px 15px;
-      margin: 10px 0 12px;
-      border-radius: 10px;
-      border: 1px solid var(--line);
-      background: #f8fafc;
-    }
-    .central-presets {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      margin: 8px 0 10px;
-    }
-    .central-input-row {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
-    .central-input {
-      flex: 1;
-      min-width: 220px;
-      height: 36px;
-      padding: 0 10px;
-      border-radius: 8px;
-      border: 1px solid var(--line-strong);
-      background: #ffffff;
-      color: var(--ink);
-      font-family: Consolas, "SFMono-Regular", Menlo, monospace;
-      font-size: 12.5px;
-    }
-    .central-input:focus {
-      outline: 2px solid rgba(37, 99, 235, .25);
-      border-color: var(--blue);
-    }
-    .compat-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 7px;
-      margin: 10px 0 14px;
-    }
-    .compat-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 4px 10px;
-      border-radius: 99px;
-      font-size: 11.5px;
-      font-weight: 700;
-      border: 1px solid var(--line);
-      background: #f8fafc;
-      color: var(--ink-soft);
-    }
-    .compat-pill.ok { background: var(--green-soft); border-color: var(--green-border); color: var(--green); }
-    .compat-pill.warn { background: #fffbeb; border-color: #fcd34d; color: #b45309; }
-    .compat-pill.bad { background: #fef2f2; border-color: #fecaca; color: #b91c1c; }
-    .deploy-alert {
-      margin: 10px 0 14px;
-      padding: 11px 14px;
-      border-radius: 9px;
-      font-size: 13px;
-      border: 1px solid #fcd34d;
-      background: #fffbeb;
-      color: #78350f;
-    }
-    .deploy-alert.danger {
-      border-color: #fecaca;
-      background: #fef2f2;
-      color: #991b1b;
-    }
-    .deploy-alert.ok {
-      border-color: var(--green-border);
-      background: var(--green-soft);
-      color: #065f46;
-    }
-    .format-row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      flex-wrap: wrap;
-      margin: 10px 0 6px;
-    }
-    @media (max-width: 720px) {
-      .strategy-grid { grid-template-columns: 1fr; }
+    .setup-note.warn { color: #b45309; }
+    .setup-note.ok { color: var(--green); }
+    .footer {
+      margin-top: 22px;
+      padding-top: 14px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 12px;
     }
 
     /* Toast */
@@ -1356,7 +1176,7 @@
         <i class="fa-solid fa-magnifying-glass"></i> Icon Browser <span class="nav-badge">1,992</span>
       </button>
       <button class="nav-tab" id="tabBtnSetup" type="button" role="tab" aria-selected="false" aria-controls="panel-setup" data-view="setup">
-        <i class="fa-solid fa-folder-open"></i> Offline Setup Guide <span class="nav-badge">4 Steps</span>
+        <i class="fa-solid fa-folder-open"></i> Setup Guide <span class="nav-badge">2 Steps</span>
       </button>
     </div>
     <span class="offline-pill"><span class="offline-dot"></span>1,992 Free Icons Offline</span>
@@ -1437,149 +1257,50 @@
       <div class="pager-wrap" id="pagerWrap"></div>
     </section>
 
-    <!-- STEP-BY-STEP LOCAL SETUP GUIDE -->
+    <!-- SIMPLE 2-STEP SETUP GUIDE -->
     <article class="setup-card view-panel" id="panel-setup" role="tabpanel" aria-labelledby="tabBtnSetup" hidden>
       <div class="setup-top">
         <div>
-          <p class="eyebrow">HTML · CSS · VS Code · Step-by-Step Guide</p>
-          <h1 style="font-size: clamp(26px, 4vw, 34px);">Font Awesome 7 Offline Setup</h1>
+          <p class="eyebrow">OFFLINE · 2 SIMPLE STEPS</p>
+          <h1 style="font-size: clamp(24px, 3.6vw, 30px);">Quick Setup Guide</h1>
+          <p class="intro" style="margin-top:4px;">Just 2 steps: paste the extracted folder into your project, then add the <code>&lt;link&gt;</code> tag inside <code>&lt;head&gt;</code>.</p>
         </div>
-        <button class="btn-mini secondary" type="button" data-switch-view="finder"><i class="fa-solid fa-magnifying-glass"></i> Open Icon Browser</button>
-      </div>
-      <p class="intro" style="margin-bottom: 16px;">Use Font Awesome icons without a CDN in your own HTML &amp; CSS projects. Download the files once, add them to your project, and get icon suggestions in VS Code.</p>
-      <div class="pills">
-        <span class="pill">Free version</span>
-        <span class="pill">Works offline</span>
-        <span class="pill">Beginner friendly</span>
-      </div>
-
-      <div class="strict-rule" role="note" aria-label="Strict Rule Before Setup">
-        <div class="strict-rule-head"><i class="fa-solid fa-triangle-exclamation"></i> Strict Rule Before You Start (Local vs Live Deploy)</div>
-        <h3>Read This Rule Before Choosing Your Path</h3>
-        <ul>
-          <li><strong>Central Folder = Local Practice Only:</strong> Storing one shared <code>fontawesome</code> folder outside your project saves copying during daily exercises, <strong>but external PC folders NEVER work on live websites (GitHub Pages / Netlify / Vercel)</strong>.</li>
-          <li><strong>Option A (Keep Local Path Forever):</strong> If you want zero path changes when deploying live, copy <code>assets/fontawesome/</code> inside each project folder (<code>./assets/fontawesome/...</code> works Offline, Live Server &amp; Live Deploy).</li>
-          <li><strong>Option B (Practice Central, Deploy with CDN):</strong> Use one central shared copy locally while learning, then swap the <code>&lt;link&gt;</code> tag in <code>&lt;head&gt;</code> to the <strong>Live CDN</strong> before publishing online.</li>
-        </ul>
-      </div>
-
-      <div class="detected-banner" id="detectedBanner">
-        <div>
-          <strong id="detectedTitle"><i class="fa-solid fa-location-crosshairs"></i> Detecting extracted folder path...</strong>
-          <span class="detected-path-val" id="detectedPathVal">Checking window location...</span>
-        </div>
-        <button class="btn-mini secondary" id="copyDetectedPathBtn" type="button" style="display:none;"><i class="fa-regular fa-copy"></i> Copy Kit Source Path</button>
+        <button class="btn-mini secondary" type="button" data-switch-view="finder"><i class="fa-solid fa-magnifying-glass"></i> Icon Browser</button>
       </div>
 
       <section>
-        <h2><span class="step">1</span>Get Font Awesome 7.3.1 Files</h2>
-        <p>Using the shared <strong>FontAwesome-7.3.1-Offline-Kit ZIP</strong>? You already have all CSS &amp; <code>webfonts</code> inside <code>My-Project/assets/fontawesome/</code> (no download needed). Otherwise, download <strong>Free for Web</strong> from the official site.</p>
-        <div class="links">
-          <a href="https://fontawesome.com/download" target="_blank" rel="noopener noreferrer">Download Font Awesome 7.3.1 <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-          <a href="https://fontawesome.com/versions" target="_blank" rel="noopener noreferrer">Check versions <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-        </div>
+        <h2><span class="step">1</span>Extract ZIP &amp; Paste into Your Project</h2>
+        <p>Right-click the downloaded ZIP &rarr; <strong>Extract All</strong>. Copy <code>My-Project/assets/fontawesome/</code> into your project folder (or code directly inside <code>My-Project/</code>).</p>
+        <div class="tree">Your-Project/
+├── index.html
+└── assets/fontawesome/   (css/ + webfonts/)</div>
       </section>
 
       <section>
-        <h2><span class="step">2</span>Choose Setup Mode &amp; Path Strategy</h2>
-        <p>Pick how you want to organize Font Awesome for your current project:</p>
-
-        <div class="strategy-grid" role="radiogroup" aria-label="Font Awesome setup strategy">
-          <button class="strategy-btn active" type="button" data-strategy="project" aria-checked="true">
-            <strong><i class="fa-solid fa-folder-tree"></i> 1. Inside Project</strong>
-            <span>Copy assets once per project. Works Offline + Live Server + Live Deploy.</span>
-          </button>
-          <button class="strategy-btn" type="button" data-strategy="central" aria-checked="false">
-            <strong><i class="fa-solid fa-hard-drive"></i> 2. Central Practice Folder</strong>
-            <span>Reuse ONE folder across class exercises without repeating files.</span>
-          </button>
-          <button class="strategy-btn" type="button" data-strategy="cdn" aria-checked="false">
-            <strong><i class="fa-solid fa-cloud-arrow-down"></i> 3. Live Deploy CDN</strong>
-            <span>Swap to online Font Awesome 7.3.1 CDN when publishing to GitHub Pages.</span>
-          </button>
+        <h2><span class="step">2</span>Copy <code>&lt;link&gt;</code> into HTML <code>&lt;head&gt;</code> &amp; Use Icons</h2>
+        <div class="ctrl-pills" id="setupModePills" role="radiogroup" aria-label="Font Awesome link option" style="margin: 10px 0 6px;">
+          <button class="ctrl-pill active" type="button" data-linkmode="local1" aria-checked="true">Local 1-Line (Recommended)</button>
+          <button class="ctrl-pill" type="button" data-linkmode="local4" aria-checked="false">Local 4-Line</button>
+          <button class="ctrl-pill" type="button" data-linkmode="shared" aria-checked="false">Shared Practice (../)</button>
+          <button class="ctrl-pill" type="button" data-linkmode="cdn" aria-checked="false">Live CDN (Online)</button>
         </div>
 
-        <div class="central-panel" id="centralConfigPanel" hidden>
-          <span class="ctrl-group-label" style="margin-bottom:4px;">Where is your central Font Awesome folder relative to your project?</span>
-          <div class="central-presets" id="centralPresetRow">
-            <button class="ctrl-pill active" type="button" data-ckind="parent1">Workspace Parent (../fontawesome)</button>
-            <button class="ctrl-pill" type="button" data-ckind="parent2">2 Folders Deep (../../fontawesome)</button>
-            <button class="ctrl-pill" type="button" data-ckind="absolute">Fixed PC Drive Path (file:// Only)</button>
-          </div>
-          <div class="central-input-row">
-            <input class="central-input" id="centralPathInput" type="text" value="../fontawesome" aria-label="Central Font Awesome base path">
-            <button class="btn-mini secondary" id="useKitSourceBtn" type="button" title="Use this extracted kit assets folder"><i class="fa-solid fa-wand-magic-sparkles"></i> Use Kit Path</button>
-          </div>
-        </div>
-
-        <div class="compat-row" id="compatRow"></div>
-        <div class="deploy-alert" id="deployAlertBox"></div>
-
-        <div class="tree" id="dynamicTree"></div>
-
-        <div class="codebox" id="copyCmdBoxWrap">
-          <span class="code-title">TERMINAL / POWERSHELL (COPY ASSETS INTO CURRENT PROJECT)</span><button class="copy" type="button">Copy</button>
-          <pre><code id="copyAssetsCmd">Copy-Item ".\My-Project\assets\fontawesome" ".\assets\fontawesome" -Recurse</code></pre>
-        </div>
-        <p class="small">Keep the <code>css</code> and <code>webfonts</code> folders together inside the same parent folder &mdash; CSS resolves font files via <code>../webfonts/</code>.</p>
-      </section>
-
-      <section>
-        <h2><span class="step">3</span>Add Generated CSS Links to HTML <code>&lt;head&gt;</code></h2>
-        <div class="format-row">
-          <p style="margin:0;">Choose <strong>1-Line</strong> (all styles) or <strong>4-Line Modular</strong>, then paste inside <code>&lt;head&gt;</code>:</p>
-          <div class="mode-switch" role="group" aria-label="Link snippet format">
-            <button class="mode-btn active" type="button" data-linkfmt="one">1-Line (all.min.css)</button>
-            <button class="mode-btn" type="button" data-linkfmt="modular">4-Line (Modular)</button>
-          </div>
-        </div>
         <div class="codebox">
-          <span class="code-title" id="headLinksTitle">HTML &middot; PROJECT-LOCAL (1-LINE)</span><button class="copy" type="button">Copy</button>
+          <span class="code-title" id="headLinksTitle">HTML &lt;HEAD&gt; · LOCAL (OFFLINE + LIVE)</span><button class="copy" type="button">Copy</button>
           <pre><code id="headLinksCode">&lt;link rel="stylesheet" href="./assets/fontawesome/css/all.min.css"&gt;</code></pre>
         </div>
-        <p>Now add icons wherever you need them (search and copy any icon from the browser tab):</p>
+        <p class="setup-note ok" id="setupModeNote"><i class="fa-solid fa-circle-check"></i><span>Works offline, in VS Code Live Server, and on GitHub Pages with no changes.</span></p>
+
         <div class="codebox">
-          <span class="code-title">HTML</span><button class="copy" type="button">Copy</button>
+          <span class="code-title">HTML &lt;BODY&gt; · PASTE ANY COPIED ICON</span><button class="copy" type="button">Copy</button>
           <pre><code>&lt;i class="fa-solid fa-house"&gt;&lt;/i&gt;
 &lt;i class="fa-regular fa-user"&gt;&lt;/i&gt;
 &lt;i class="fa-brands fa-github"&gt;&lt;/i&gt;</code></pre>
         </div>
-        <p class="small">Use <code>fa-solid</code> for solid icons, <code>fa-regular</code> for regular icons, and <code>fa-brands</code> for brand logos.</p>
-      </section>
-
-      <section>
-        <h2><span class="step">4</span>Get icon suggestions in VS Code</h2>
-        <p>Install the <a href="https://marketplace.visualstudio.com/items?itemName=Thinker.font-awesome" target="_blank" rel="noopener noreferrer">Font Awesome extension by Thinker</a>. Its current listing advertises Font Awesome 5, 6 and 7 support.</p>
-        <ol>
-          <li>Open VS Code Extensions with <code>Ctrl + Shift + X</code>.</li>
-          <li>Search for <strong>Font Awesome</strong> by <strong>Thinker</strong>, then install it.</li>
-          <li>In your editor, type <code>fa:</code> and press <code>Ctrl + Space</code>.</li>
-          <li>Choose an icon suggestion and its code snippet.</li>
-        </ol>
-        <div class="notice">
-          <strong>Important: use the right autocomplete extension</strong>
-          The older &ldquo;Font Awesome Auto-complete &amp; Preview&rdquo; extension documents support only for versions 4, 5 and 6&mdash;not version 7. For Font Awesome 7, use the Thinker extension linked above.
-        </div>
-        <p class="small">The extension helps you write the code. Your webpage displays icons from the local CSS and webfont files, so it does not need internet.</p>
-        <div class="links">
-          <a href="https://marketplace.visualstudio.com/items?itemName=Janne252.fontawesome-autocomplete" target="_blank" rel="noopener noreferrer">Older autocomplete extension details <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-        </div>
-      </section>
-
-      <section>
-        <h2>That's it &mdash; test offline</h2>
-        <p>Disconnect from the internet and reload your page. If the icons still appear, your local setup is working.</p>
-        <p>If icons are missing, check the CSS path and make sure <code>css</code> and <code>webfonts</code> are still in the same Font Awesome folder.</p>
       </section>
 
       <footer class="footer">
-        <strong>Official references</strong>
-        <div class="links">
-          <a href="https://docs.fontawesome.com/web/setup/host-yourself/webfonts" target="_blank" rel="noopener noreferrer">Offline / self-hosting instructions</a>
-          <a href="https://fontawesome.com/icons" target="_blank" rel="noopener noreferrer">Browse icons online</a>
-          <a href="https://marketplace.visualstudio.com/items?itemName=Thinker.font-awesome" target="_blank" rel="noopener noreferrer">VS Code extension</a>
-        </div>
-        <p>Standalone offline guide &amp; icon browser. All Font Awesome Free 7.3.1 webfonts, CSS rules, and 1,992 icon definitions are embedded directly inside this document.</p>
+        Tip: Always keep <code>css/</code> and <code>webfonts/</code> inside the same <code>fontawesome/</code> folder. For VS Code autocomplete, install <strong>Font Awesome</strong> by Thinker.
       </footer>
     </article>
   </main>
@@ -2399,259 +2120,69 @@
 
       document.getElementById('copyHeadLinksBtn').addEventListener('click', function () {
         var code = document.getElementById('headLinksCode').textContent.trim();
-        copyText(code, 'Copied CSS &lt;link&gt; tags (' + setupState.linkFmt + ')');
+        copyText(code, 'Copied &lt;link&gt; tag for HTML &lt;head&gt;');
       });
 
-      // Dynamic Extracted Path Detection & Setup Generator
-      var kitInfo = (function () {
-        var isFile = window.location.protocol === 'file:';
-        if (!isFile) {
-          return {
-            isFile: false,
-            isWindows: false,
-            kitDirNative: '',
-            faAssetsNative: './My-Project/assets/fontawesome',
-            faAssetsUrl: ''
-          };
+      // Simple 2-Step Setup Switcher
+      var SETUP_MODES = {
+        local1: {
+          title: 'HTML <HEAD> · LOCAL (OFFLINE + LIVE)',
+          code: '<link rel="stylesheet" href="./assets/fontawesome/css/all.min.css">',
+          cls: 'setup-note ok',
+          icon: 'fa-solid fa-circle-check',
+          note: 'Works offline, in VS Code Live Server, and on GitHub Pages with no changes.'
+        },
+        local4: {
+          title: 'HTML <HEAD> · LOCAL 4-LINE MODULAR',
+          code: '<link rel="stylesheet" href="./assets/fontawesome/css/fontawesome.css">\n' +
+                '<link rel="stylesheet" href="./assets/fontawesome/css/solid.css">\n' +
+                '<link rel="stylesheet" href="./assets/fontawesome/css/regular.css">\n' +
+                '<link rel="stylesheet" href="./assets/fontawesome/css/brands.css">',
+          cls: 'setup-note ok',
+          icon: 'fa-solid fa-circle-check',
+          note: 'Loads Core, Solid, Regular & Brands separately. Works offline and live.'
+        },
+        shared: {
+          title: 'HTML <HEAD> · SHARED PRACTICE FOLDER',
+          code: '<link rel="stylesheet" href="../fontawesome/css/all.min.css">',
+          cls: 'setup-note warn',
+          icon: 'fa-solid fa-triangle-exclamation',
+          note: 'Local practice only — copy assets/fontawesome/ into your project or switch to Live CDN before deploying.'
+        },
+        cdn: {
+          title: 'HTML <HEAD> · LIVE DEPLOY CDN (7.3.1)',
+          code: '<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">',
+          cls: 'setup-note',
+          icon: 'fa-solid fa-globe',
+          note: 'Requires internet. Best when publishing online without committing local font files.'
         }
-        var decoded = window.location.pathname;
-        try { decoded = decodeURIComponent(window.location.pathname); } catch (e) {}
-        var cleanPath = decoded.replace(/^\/([A-Za-z]:)/, '$1');
-        var slashIdx = cleanPath.lastIndexOf('/');
-        var dirSlash = slashIdx !== -1 ? cleanPath.slice(0, slashIdx) : cleanPath;
-        var isWin = /^[A-Za-z]:/.test(dirSlash);
-        var dirNative = isWin ? dirSlash.replace(/\//g, '\\') : dirSlash;
-        var faSlash = dirSlash + '/My-Project/assets/fontawesome';
-        var faNative = isWin ? faSlash.replace(/\//g, '\\') : faSlash;
-        var faUrl = 'file://' + (faSlash.charAt(0) === '/' ? '' : '/') + encodeURI(faSlash).replace(/#/g, '%23');
-        return {
-          isFile: true,
-          isWindows: isWin,
-          kitDirSlash: dirSlash,
-          kitDirNative: dirNative,
-          faAssetsSlash: faSlash,
-          faAssetsNative: faNative,
-          faAssetsUrl: faUrl
-        };
-      })();
-
-      var setupState = {
-        strategy: 'project',
-        centralKind: 'parent1',
-        centralCustom: '../fontawesome',
-        linkFmt: 'one'
       };
 
-      var detectedTitleEl = document.getElementById('detectedTitle');
-      var detectedPathValEl = document.getElementById('detectedPathVal');
-      var copyDetectedBtn = document.getElementById('copyDetectedPathBtn');
-      var centralPanelEl = document.getElementById('centralConfigPanel');
-      var centralInputEl = document.getElementById('centralPathInput');
-      var useKitSourceBtn = document.getElementById('useKitSourceBtn');
-      var compatRowEl = document.getElementById('compatRow');
-      var deployAlertEl = document.getElementById('deployAlertBox');
-      var dynamicTreeEl = document.getElementById('dynamicTree');
-      var copyCmdBoxWrap = document.getElementById('copyCmdBoxWrap');
-      var copyAssetsCmdEl = document.getElementById('copyAssetsCmd');
       var headLinksTitleEl = document.getElementById('headLinksTitle');
       var headLinksCodeEl = document.getElementById('headLinksCode');
+      var setupModeNoteEl = document.getElementById('setupModeNote');
 
-      if (kitInfo.isFile) {
-        detectedTitleEl.innerHTML = '<i class="fa-solid fa-location-dot" style="color:var(--green);"></i> Auto-Detected Local Kit Folder:';
-        detectedPathValEl.textContent = kitInfo.kitDirNative;
-        copyDetectedBtn.style.display = 'inline-flex';
-        copyDetectedBtn.addEventListener('click', function () {
-          copyText(kitInfo.faAssetsNative, 'Copied kit Font Awesome source path');
-        });
-      } else {
-        detectedTitleEl.innerHTML = '<i class="fa-solid fa-globe" style="color:var(--blue);"></i> Opened via HTTP Server (' + escapeHtml(window.location.host || 'local') + ')';
-        detectedPathValEl.textContent = 'Portable relative paths active. Open this file directly via file:/// from your extracted ZIP folder to auto-detect its drive path.';
+      function applySetupMode(modeKey) {
+        var cfg = SETUP_MODES[modeKey] || SETUP_MODES.local1;
+        headLinksTitleEl.textContent = cfg.title;
+        headLinksCodeEl.textContent = cfg.code;
+        setupModeNoteEl.className = cfg.cls;
+        setupModeNoteEl.innerHTML = '<i class="' + cfg.icon + '"></i><span>' + cfg.note + '</span>';
       }
 
-      function normalizeHrefBase(raw) {
-        var s = (raw || '').trim().replace(/\/+$/, '');
-        if (!s) return './assets/fontawesome';
-        if (/^file:\/\//i.test(s)) return s;
-        if (/^[A-Za-z]:[\\/]/.test(s)) {
-          var posix = s.replace(/\\/g, '/');
-          return 'file:///' + encodeURI(posix).replace(/#/g, '%23');
-        }
-        if (s.charAt(0) === '/' && !s.startsWith('//')) {
-          return 'file://' + encodeURI(s).replace(/#/g, '%23');
-        }
-        return s.replace(/\\/g, '/');
-      }
-
-      function renderDynamicSetup() {
-        var strat = setupState.strategy;
-        var fmt = setupState.linkFmt;
-        var baseHref = './assets/fontawesome';
-        var treeText = '';
-        var compatHtml = '';
-        var alertCls = 'deploy-alert';
-        var alertHtml = '';
-        var showCentral = strat === 'central';
-        var showCmd = strat !== 'cdn';
-
-        centralPanelEl.hidden = !showCentral;
-        copyCmdBoxWrap.hidden = !showCmd;
-
-        if (strat === 'project') {
-          baseHref = './assets/fontawesome';
-          compatHtml =
-            '<span class="compat-pill ok"><i class="fa-solid fa-check"></i> Offline</span>' +
-            '<span class="compat-pill ok"><i class="fa-solid fa-check"></i> VS Code Live Server</span>' +
-            '<span class="compat-pill ok"><i class="fa-solid fa-check"></i> GitHub Pages / Live Deploy</span>';
-          alertCls = 'deploy-alert ok';
-          alertHtml = '<strong>Deploy-Ready Setup:</strong> Because <code>assets/fontawesome/</code> lives inside your project folder, this exact <code>&lt;link&gt;</code> works everywhere with zero edits before deploy.';
-          treeText =
-            'My-Project/\n' +
-            '├── index.html\n' +
-            '└── assets/\n' +
-            '    └── fontawesome/\n' +
-            '        ├── css/ (' + (fmt === 'one' ? 'all.min.css' : 'fontawesome.css, solid.css, regular.css, brands.css') + ')\n' +
-            '        └── webfonts/';
-          var srcWin = kitInfo.isFile ? kitInfo.faAssetsNative : '<EXTRACTED_KIT_PATH>\\My-Project\\assets\\fontawesome';
-          var srcPosix = kitInfo.isFile ? kitInfo.faAssetsSlash : '<EXTRACTED_KIT_PATH>/My-Project/assets/fontawesome';
-          copyAssetsCmdEl.textContent = kitInfo.isWindows || !kitInfo.isFile
-            ? 'Copy-Item "' + srcWin + '" ".\\assets\\fontawesome" -Recurse'
-            : 'mkdir -p ./assets && cp -r "' + srcPosix + '" ./assets/fontawesome';
-        } else if (strat === 'central') {
-          var isAbs = setupState.centralKind === 'absolute' || /^[A-Za-z]:[\\/]|^\/|^file:\/\//i.test(setupState.centralCustom);
-          baseHref = normalizeHrefBase(setupState.centralCustom);
-
-          if (isAbs) {
-            compatHtml =
-              '<span class="compat-pill ok"><i class="fa-solid fa-check"></i> Double-Click file://</span>' +
-              '<span class="compat-pill bad"><i class="fa-solid fa-xmark"></i> Blocked by Live Server</span>' +
-              '<span class="compat-pill bad"><i class="fa-solid fa-xmark"></i> Never Works Live Online</span>';
-            alertCls = 'deploy-alert danger';
-            alertHtml = '<strong>Strict Warning (Fixed Drive Path):</strong> Chrome/Edge block <code>file:///</code> links inside <code>http://</code> (Live Server) and live sites. Use this only if double-clicking HTML files locally. Before deploying, copy <code>assets/fontawesome/</code> into the project or switch to CDN!';
-            treeText =
-              'Central PC Folder:  ' + setupState.centralCustom + '\n' +
-              '  ├── css/\n' +
-              '  └── webfonts/\n\n' +
-              'Any Practice File (double-click index.html locally):\n' +
-              '  └── D:/Practice/task-01/index.html   (links directly to central path)';
-          } else {
-            var depthPrefix = setupState.centralKind === 'parent2' ? '../../' : '../';
-            compatHtml =
-              '<span class="compat-pill ok"><i class="fa-solid fa-check"></i> Offline</span>' +
-              '<span class="compat-pill warn"><i class="fa-solid fa-circle-info"></i> Live Server (Open Workspace Root!)</span>' +
-              '<span class="compat-pill bad"><i class="fa-solid fa-xmark"></i> Must Copy or Switch to CDN Before Deploy</span>';
-            alertCls = 'deploy-alert';
-            alertHtml = '<strong>Workspace Practice Rule:</strong> Open your outer workspace folder (containing both <code>fontawesome/</code> and your projects) in VS Code so Live Server finds <code>' + escapeHtml(baseHref) + '</code>. Before GitHub Pages deploy, copy <code>assets/fontawesome/</code> into the project OR switch to Option 3 (CDN)!';
-            treeText =
-              'my-webdev-workspace/   <-- Open THIS parent folder in VS Code!\n' +
-              '├── fontawesome/        <-- Keep ONE central copy here\n' +
-              '│   ├── css/\n' +
-              '│   └── webfonts/\n' +
-              (depthPrefix === '../../'
-                ? '└── milestone-1/\n    └── task-01/\n        └── index.html   (links ../../fontawesome/css/...)'
-                : '├── project-01/\n│   └── index.html       (links ../fontawesome/css/...)\n└── project-02/\n    └── index.html       (links ../fontawesome/css/...)');
-          }
-          var srcCentral = kitInfo.isFile ? kitInfo.faAssetsNative : '<EXTRACTED_KIT_PATH>\\My-Project\\assets\\fontawesome';
-          var destCentral = isAbs ? setupState.centralCustom : '.\\fontawesome';
-          if (kitInfo.isFile && destCentral.trim().toLowerCase() === srcCentral.trim().toLowerCase()) {
-            copyAssetsCmdEl.textContent = '# Already pointing directly to extracted kit source: ' + srcCentral;
-          } else {
-            copyAssetsCmdEl.textContent = kitInfo.isWindows || !kitInfo.isFile
-              ? 'Copy-Item "' + srcCentral + '" "' + destCentral + '" -Recurse'
-              : 'cp -r "' + (kitInfo.isFile ? kitInfo.faAssetsSlash : srcCentral) + '" "' + setupState.centralCustom + '"';
-          }
-        } else {
-          baseHref = 'https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1';
-          compatHtml =
-            '<span class="compat-pill bad"><i class="fa-solid fa-wifi"></i> Requires Internet</span>' +
-            '<span class="compat-pill ok"><i class="fa-solid fa-check"></i> Live Server</span>' +
-            '<span class="compat-pill ok"><i class="fa-solid fa-check"></i> Instant GitHub Pages / Netlify Deploy</span>';
-          alertCls = 'deploy-alert ok';
-          alertHtml = '<strong>Live Deploy Switch:</strong> Ideal if you practiced offline using one central folder on your PC and now want to push your HTML/CSS cleanly to GitHub Pages without committing font files.';
-          treeText =
-            'my-deploy-project/     <-- Push straight to GitHub Pages / Netlify!\n' +
-            '├── index.html         <-- Uses https://cdnjs.cloudflare.com/.../7.3.1/\n' +
-            '└── styles.css';
-        }
-
-        compatRowEl.innerHTML = compatHtml;
-        deployAlertEl.className = alertCls;
-        deployAlertEl.innerHTML = alertHtml;
-        dynamicTreeEl.textContent = treeText;
-
-        var isCdn = strat === 'cdn';
-        var suffix = isCdn ? '.min.css' : '.css';
-        var snippet = '';
-        if (fmt === 'one') {
-          snippet = '<link rel="stylesheet" href="' + baseHref + '/css/all.min.css">';
-        } else {
-          snippet =
-            '<link rel="stylesheet" href="' + baseHref + '/css/fontawesome' + suffix + '">\n' +
-            '<link rel="stylesheet" href="' + baseHref + '/css/solid' + suffix + '">\n' +
-            '<link rel="stylesheet" href="' + baseHref + '/css/regular' + suffix + '">\n' +
-            '<link rel="stylesheet" href="' + baseHref + '/css/brands' + suffix + '">';
-        }
-        var labelStrat = strat === 'project' ? 'PROJECT-LOCAL' : (strat === 'central' ? 'CENTRAL PRACTICE' : 'LIVE CDN 7.3.1');
-        var labelFmt = fmt === 'one' ? '1-LINE' : '4-LINE MODULAR';
-        headLinksTitleEl.textContent = 'HTML · ' + labelStrat + ' (' + labelFmt + ')';
-        headLinksCodeEl.textContent = snippet;
-      }
-
-      document.querySelectorAll('.strategy-btn').forEach(function (btn) {
+      document.querySelectorAll('#setupModePills .ctrl-pill').forEach(function (btn) {
         btn.addEventListener('click', function () {
-          document.querySelectorAll('.strategy-btn').forEach(function (b) {
+          document.querySelectorAll('#setupModePills .ctrl-pill').forEach(function (b) {
             b.classList.remove('active');
             b.setAttribute('aria-checked', 'false');
           });
           btn.classList.add('active');
           btn.setAttribute('aria-checked', 'true');
-          setupState.strategy = btn.getAttribute('data-strategy');
-          renderDynamicSetup();
+          applySetupMode(btn.getAttribute('data-linkmode'));
         });
       });
 
-      document.querySelectorAll('#centralPresetRow .ctrl-pill').forEach(function (btn) {
-        btn.addEventListener('click', function () {
-          document.querySelectorAll('#centralPresetRow .ctrl-pill').forEach(function (b) { b.classList.remove('active'); });
-          btn.classList.add('active');
-          var kind = btn.getAttribute('data-ckind');
-          setupState.centralKind = kind;
-          if (kind === 'parent1') {
-            setupState.centralCustom = '../fontawesome';
-          } else if (kind === 'parent2') {
-            setupState.centralCustom = '../../fontawesome';
-          } else {
-            setupState.centralCustom = kitInfo.isFile ? kitInfo.faAssetsNative : 'C:\\Tools\\fontawesome';
-          }
-          centralInputEl.value = setupState.centralCustom;
-          renderDynamicSetup();
-        });
-      });
-
-      centralInputEl.addEventListener('input', function () {
-        setupState.centralCustom = centralInputEl.value;
-        renderDynamicSetup();
-      });
-
-      useKitSourceBtn.addEventListener('click', function () {
-        setupState.centralKind = 'absolute';
-        setupState.centralCustom = kitInfo.isFile ? kitInfo.faAssetsNative : './My-Project/assets/fontawesome';
-        centralInputEl.value = setupState.centralCustom;
-        document.querySelectorAll('#centralPresetRow .ctrl-pill').forEach(function (b) {
-          b.classList.toggle('active', b.getAttribute('data-ckind') === 'absolute');
-        });
-        renderDynamicSetup();
-      });
-
-      document.querySelectorAll('[data-linkfmt]').forEach(function (btn) {
-        btn.addEventListener('click', function () {
-          document.querySelectorAll('[data-linkfmt]').forEach(function (b) { b.classList.remove('active'); });
-          btn.classList.add('active');
-          setupState.linkFmt = btn.getAttribute('data-linkfmt');
-          renderDynamicSetup();
-        });
-      });
-
-      renderDynamicSetup();
+      applySetupMode('local1');
 
       // Top-level View Tabs (Icon Browser <-> Offline Setup Guide)
       var finderPanel = document.getElementById('panel-finder');
