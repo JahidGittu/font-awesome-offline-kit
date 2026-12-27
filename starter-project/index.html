@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Font Awesome 7.3.1 — Offline Starter Project</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232563eb'/%3E%3Ctext x='50%25' y='56%25' dominant-baseline='middle' text-anchor='middle' fill='%23ffffff' font-family='Arial,sans-serif' font-weight='800' font-size='28'%3EFA%3C/text%3E%3C/svg%3E">
+  <!-- Offline Font Awesome 7.3.1 CSS (no internet / CDN needed) -->
+  <link rel="stylesheet" href="./assets/fontawesome/css/fontawesome.css">
+  <link rel="stylesheet" href="./assets/fontawesome/css/solid.css">
+  <link rel="stylesheet" href="./assets/fontawesome/css/regular.css">
+  <link rel="stylesheet" href="./assets/fontawesome/css/brands.css">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: #f6f8fb;
+      color: #172033;
+      line-height: 1.6;
+      padding: 28px 16px;
+    }
+    .container { max-width: 960px; margin: 0 auto; }
+    header.nav {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 14px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .logo { font-weight: 800; font-size: 18px; display: flex; align-items: center; gap: 8px; color: #2563eb; }
+    .nav-links { display: flex; gap: 18px; list-style: none; flex-wrap: wrap; }
+    .nav-links a { text-decoration: none; color: #334155; font-weight: 600; font-size: 14px; display: inline-flex; align-items: center; gap: 6px; }
+    .nav-links a:hover { color: #2563eb; }
+    .card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 14px;
+      padding: 28px;
+      margin-bottom: 20px;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 10px;
+      border-radius: 99px;
+      background: #ecfdf3;
+      color: #137547;
+      border: 1px solid #a7f3d0;
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    h1 { font-size: 28px; margin-bottom: 8px; }
+    p.lead { color: #64748b; margin-bottom: 20px; }
+    .actions { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 22px; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 18px;
+      border-radius: 8px;
+      border: 1px solid #2563eb;
+      background: #2563eb;
+      color: #ffffff;
+      font-weight: 650;
+      font-size: 14px;
+      cursor: pointer;
+    }
+    .btn.outline { background: #ffffff; color: #2563eb; }
+    .demo-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px;
+    }
+    .demo-item {
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 16px;
+      background: #f8fafc;
+    }
+    .demo-item i { font-size: 24px; color: #183153; margin-bottom: 8px; display: block; }
+    .demo-item code { font-size: 12px; color: #2563eb; word-break: break-all; }
+    footer {
+      text-align: center;
+      color: #64748b;
+      font-size: 13px;
+      padding-top: 8px;
+    }
+    .socials { display: flex; justify-content: center; gap: 14px; margin-top: 10px; font-size: 18px; }
+    .socials a { color: #334155; }
+    .socials a:hover { color: #2563eb; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="nav">
+      <div class="logo"><i class="fa-solid fa-bolt"></i><span>MyProject</span></div>
+      <ul class="nav-links">
+        <li><a href="#"><i class="fa-solid fa-house"></i> Home</a></li>
+        <li><a href="#"><i class="fa-solid fa-laptop-code"></i> Projects</a></li>
+        <li><a href="#"><i class="fa-regular fa-user"></i> About</a></li>
+        <li><a href="#"><i class="fa-solid fa-envelope"></i> Contact</a></li>
+      </ul>
+    </header>
+
+    <section class="card">
+      <span class="badge"><i class="fa-solid fa-circle-check"></i> Font Awesome 7.3.1 Working Offline</span>
+      <h1>Offline Starter Template</h1>
+      <p class="lead">Open <code>font-awesome-offline-guide.html</code>, search any icon, click Copy HTML, and paste the <code>&lt;i&gt;</code> tag directly inside this file in VS Code.</p>
+
+      <div class="actions">
+        <button class="btn" type="button"><i class="fa-solid fa-download"></i> Download CV</button>
+        <button class="btn outline" type="button"><i class="fa-regular fa-heart"></i> Save Project</button>
+        <button class="btn outline" type="button"><i class="fa-solid fa-cart-shopping"></i> Add to Cart</button>
+      </div>
+
+      <!-- Paste your own icons below to test -->
+      <div class="demo-grid">
+        <div class="demo-item">
+          <i class="fa-solid fa-house"></i>
+          <strong>Solid Style</strong><br>
+          <code>&lt;i class="fa-solid fa-house"&gt;&lt;/i&gt;</code>
+        </div>
+        <div class="demo-item">
+          <i class="fa-regular fa-star"></i>
+          <strong>Regular Style</strong><br>
+          <code>&lt;i class="fa-regular fa-star"&gt;&lt;/i&gt;</code>
+        </div>
+        <div class="demo-item">
+          <i class="fa-brands fa-github"></i>
+          <strong>Brands Style</strong><br>
+          <code>&lt;i class="fa-brands fa-github"&gt;&lt;/i&gt;</code>
+        </div>
+        <div class="demo-item">
+          <i class="fa-solid fa-rocket fa-bounce"></i>
+          <strong>Built-in Animation</strong><br>
+          <code>&lt;i class="fa-solid fa-rocket fa-bounce"&gt;&lt;/i&gt;</code>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>Local Font Awesome 7.3.1 setup &mdash; works 100% without internet.</p>
+      <div class="socials">
+        <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
