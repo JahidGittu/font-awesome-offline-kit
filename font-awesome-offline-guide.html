@@ -1473,7 +1473,7 @@
 
       <section>
         <h2><span class="step">1</span>Get Font Awesome 7.3.1 Files</h2>
-        <p>Using the shared <strong>FontAwesome-7.3.1-Offline-Kit ZIP</strong>? You already have all CSS &amp; <code>webfonts</code> inside <code>starter-project/assets/fontawesome/</code> (no download needed). Otherwise, download <strong>Free for Web</strong> from the official site.</p>
+        <p>Using the shared <strong>FontAwesome-7.3.1-Offline-Kit ZIP</strong>? You already have all CSS &amp; <code>webfonts</code> inside <code>My-Project/assets/fontawesome/</code> (no download needed). Otherwise, download <strong>Free for Web</strong> from the official site.</p>
         <div class="links">
           <a href="https://fontawesome.com/download" target="_blank" rel="noopener noreferrer">Download Font Awesome 7.3.1 <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
           <a href="https://fontawesome.com/versions" target="_blank" rel="noopener noreferrer">Check versions <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
@@ -1519,7 +1519,7 @@
 
         <div class="codebox" id="copyCmdBoxWrap">
           <span class="code-title">TERMINAL / POWERSHELL (COPY ASSETS INTO CURRENT PROJECT)</span><button class="copy" type="button">Copy</button>
-          <pre><code id="copyAssetsCmd">Copy-Item ".\starter-project\assets\fontawesome" ".\assets\fontawesome" -Recurse</code></pre>
+          <pre><code id="copyAssetsCmd">Copy-Item ".\My-Project\assets\fontawesome" ".\assets\fontawesome" -Recurse</code></pre>
         </div>
         <p class="small">Keep the <code>css</code> and <code>webfonts</code> folders together inside the same parent folder &mdash; CSS resolves font files via <code>../webfonts/</code>.</p>
       </section>
@@ -2410,7 +2410,7 @@
             isFile: false,
             isWindows: false,
             kitDirNative: '',
-            faAssetsNative: './starter-project/assets/fontawesome',
+            faAssetsNative: './My-Project/assets/fontawesome',
             faAssetsUrl: ''
           };
         }
@@ -2421,7 +2421,7 @@
         var dirSlash = slashIdx !== -1 ? cleanPath.slice(0, slashIdx) : cleanPath;
         var isWin = /^[A-Za-z]:/.test(dirSlash);
         var dirNative = isWin ? dirSlash.replace(/\//g, '\\') : dirSlash;
-        var faSlash = dirSlash + '/starter-project/assets/fontawesome';
+        var faSlash = dirSlash + '/My-Project/assets/fontawesome';
         var faNative = isWin ? faSlash.replace(/\//g, '\\') : faSlash;
         var faUrl = 'file://' + (faSlash.charAt(0) === '/' ? '' : '/') + encodeURI(faSlash).replace(/#/g, '%23');
         return {
@@ -2505,14 +2505,14 @@
           alertCls = 'deploy-alert ok';
           alertHtml = '<strong>Deploy-Ready Setup:</strong> Because <code>assets/fontawesome/</code> lives inside your project folder, this exact <code>&lt;link&gt;</code> works everywhere with zero edits before deploy.';
           treeText =
-            'my-project/\n' +
+            'My-Project/\n' +
             '├── index.html\n' +
             '└── assets/\n' +
             '    └── fontawesome/\n' +
             '        ├── css/ (' + (fmt === 'one' ? 'all.min.css' : 'fontawesome.css, solid.css, regular.css, brands.css') + ')\n' +
             '        └── webfonts/';
-          var srcWin = kitInfo.isFile ? kitInfo.faAssetsNative : '<EXTRACTED_KIT_PATH>\\starter-project\\assets\\fontawesome';
-          var srcPosix = kitInfo.isFile ? kitInfo.faAssetsSlash : '<EXTRACTED_KIT_PATH>/starter-project/assets/fontawesome';
+          var srcWin = kitInfo.isFile ? kitInfo.faAssetsNative : '<EXTRACTED_KIT_PATH>\\My-Project\\assets\\fontawesome';
+          var srcPosix = kitInfo.isFile ? kitInfo.faAssetsSlash : '<EXTRACTED_KIT_PATH>/My-Project/assets/fontawesome';
           copyAssetsCmdEl.textContent = kitInfo.isWindows || !kitInfo.isFile
             ? 'Copy-Item "' + srcWin + '" ".\\assets\\fontawesome" -Recurse'
             : 'mkdir -p ./assets && cp -r "' + srcPosix + '" ./assets/fontawesome';
@@ -2550,7 +2550,7 @@
                 ? '└── milestone-1/\n    └── task-01/\n        └── index.html   (links ../../fontawesome/css/...)'
                 : '├── project-01/\n│   └── index.html       (links ../fontawesome/css/...)\n└── project-02/\n    └── index.html       (links ../fontawesome/css/...)');
           }
-          var srcCentral = kitInfo.isFile ? kitInfo.faAssetsNative : '<EXTRACTED_KIT_PATH>\\starter-project\\assets\\fontawesome';
+          var srcCentral = kitInfo.isFile ? kitInfo.faAssetsNative : '<EXTRACTED_KIT_PATH>\\My-Project\\assets\\fontawesome';
           var destCentral = isAbs ? setupState.centralCustom : '.\\fontawesome';
           if (kitInfo.isFile && destCentral.trim().toLowerCase() === srcCentral.trim().toLowerCase()) {
             copyAssetsCmdEl.textContent = '# Already pointing directly to extracted kit source: ' + srcCentral;
@@ -2634,7 +2634,7 @@
 
       useKitSourceBtn.addEventListener('click', function () {
         setupState.centralKind = 'absolute';
-        setupState.centralCustom = kitInfo.isFile ? kitInfo.faAssetsNative : './starter-project/assets/fontawesome';
+        setupState.centralCustom = kitInfo.isFile ? kitInfo.faAssetsNative : './My-Project/assets/fontawesome';
         centralInputEl.value = setupState.centralCustom;
         document.querySelectorAll('#centralPresetRow .ctrl-pill').forEach(function (b) {
           b.classList.toggle('active', b.getAttribute('data-ckind') === 'absolute');

@@ -16,8 +16,8 @@ A complete, standalone **100% offline** Font Awesome `7.3.1` toolkit built for w
 - **Dynamic Setup Configurator (Tabbed):**
   - Separate **Icon Browser** and **Offline Setup Guide** workspace tabs.
   - Auto-detects the extracted folder path when opened locally via `file:///` and generates copyable setup commands plus `1-Line (all.min.css)` or `4-Line (Modular)` `<link>` snippets.
-- **Ready VS Code Starter Project (`starter-project/`):**
-  - Includes [`starter-project/index.html`](./starter-project/index.html) pre-wired to local CSS and `.woff2` files so students can test offline rendering immediately.
+- **Ready VS Code Project (`My-Project/`):**
+  - Includes [`My-Project/index.html`](./My-Project/index.html) pre-wired to local CSS and `.woff2` files so students can test offline rendering immediately.
 
 ---
 
@@ -28,7 +28,7 @@ FontAwesome-7.3.1-Offline-Kit/
 ├── font-awesome-offline-guide.html   # Standalone 1,992-icon offline search + setup guide
 ├── README.md                         # Full documentation & step-by-step setup (this file)
 ├── README.txt                        # Plain-text quick start for extracted ZIP users
-└── starter-project/                  # Ready-to-run VS Code HTML template
+└── My-Project/                       # Ready-to-run VS Code HTML template
     ├── index.html
     └── assets/
         └── fontawesome/
@@ -60,8 +60,8 @@ FontAwesome-7.3.1-Offline-Kit/
    - Double-click `font-awesome-offline-guide.html` in any browser (Chrome, Edge, Firefox).
    - Browse the **Popular** essentials, open **Topic Packs (68)** (like `Animals`), or press `/` (`Ctrl + K`) to search all `1,992` icons.
    - Click an icon card to open the **Preview Modal** and click **Copy HTML** (or enable **1-Click Copy** mode for direct copying).
-3. **Open `starter-project/` in VS Code:**
-   - Open the `starter-project/` folder in VS Code and launch **Live Server** (or open `index.html` directly) to see offline icons working immediately.
+3. **Open `My-Project/` in VS Code:**
+   - Open the `My-Project/` folder in VS Code and launch **Live Server** (or open `My-Project/index.html` directly) to see offline icons working immediately.
 
 ---
 
@@ -88,10 +88,10 @@ FontAwesome-7.3.1-Offline-Kit/
 ## Step-by-Step Local Setup Guide
 
 ### Step 1: Copy `assets/fontawesome/` into Your Project
-Copy `starter-project/assets/fontawesome/` inside your own project folder (or switch to the **Offline Setup Guide** tab inside `font-awesome-offline-guide.html` to copy the exact PowerShell/Terminal command generated from your folder path):
+Copy `My-Project/assets/fontawesome/` inside another project folder (or switch to the **Offline Setup Guide** tab inside `font-awesome-offline-guide.html` to copy the exact PowerShell/Terminal command generated from your folder path):
 
 ```powershell
-Copy-Item ".\starter-project\assets\fontawesome" ".\assets\fontawesome" -Recurse
+Copy-Item ".\My-Project\assets\fontawesome" ".\assets\fontawesome" -Recurse
 ```
 
 Keep both `css/` and `webfonts/` inside the same `fontawesome/` directory because the CSS files load font glyphs via relative `../webfonts/` paths.
@@ -152,4 +152,4 @@ Disconnect your internet connection and reload `index.html`. If icons render cle
 
 ## License
 
-Font Awesome Free `7.3.1` is dual/multi-licensed by Fonticons, Inc. (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License). See [`starter-project/assets/fontawesome/LICENSE.txt`](./starter-project/assets/fontawesome/LICENSE.txt) for full details.
+Font Awesome Free `7.3.1` is dual/multi-licensed by Fonticons, Inc. (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License). See [`My-Project/assets/fontawesome/LICENSE.txt`](./My-Project/assets/fontawesome/LICENSE.txt) for full details.

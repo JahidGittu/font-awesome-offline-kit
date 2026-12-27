@@ -7,14 +7,14 @@ What is inside this package:
    - Default Popular icons view + Live preview modal + 1-click Copy HTML for VS Code.
    - Works completely without internet!
 
-2. starter-project/
-   - Ready-to-use HTML starter project with Font Awesome 7.3.1 already linked locally.
+2. My-Project/
+   - Ready-to-use HTML project template with Font Awesome 7.3.1 already linked locally.
    - Contains assets/fontawesome/css/ and assets/fontawesome/webfonts/.
 
 Quick Start (3 Easy Steps):
 1. Extract this entire ZIP folder first (Right click -> Extract All).
 2. Open font-awesome-offline-guide.html in your browser to search & copy icons.
-3. Open starter-project/ in VS Code (or copy starter-project/assets/fontawesome/ into your own project folder) and paste copied <i> tags into index.html.
+3. Open My-Project/ in VS Code (or copy My-Project/assets/fontawesome/ into another project folder) and paste copied <i> tags into index.html.
 
 STRICT RULE (Local Practice vs Live Deploy):
 - Central shared folder on your PC works ONLY for local offline practice (never deploy with an external PC path).
